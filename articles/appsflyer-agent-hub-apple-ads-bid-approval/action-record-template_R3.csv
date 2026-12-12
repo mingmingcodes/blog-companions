@@ -1,0 +1,26 @@
+record,field,example_or_placeholder
+evidence,evidence_reference,sim/evidence/US-DEMO-01
+evidence,provider_and_report,Apple Ads reported metric or labelled agent estimate
+evidence,period_end_utc,2026-12-11T08:00:00Z
+evidence,retrieved_at_utc,2026-12-11T08:02:00Z
+evidence,kind,estimated_hourly
+evidence,market_and_placement,US / all positions
+evidence,current_estimate_band,31–40%
+evidence,reported_baseline_and_date,43% / 2026-12-10 / separate mock Apple daily record
+evidence,target_share_band,61–70% / own policy
+recommendation,action_id_and_revision,DEMO-01 / r1
+recommendation,account_campaign_ad_group_keyword_ids,ACT-DEMO/CMP-DEMO/AG-DEMO/KW-DEMO
+recommendation,bid_mode_and_affected_markets,MANUAL_MAX_CPT / US
+recommendation,currency_and_price_before,USD 2.10
+recommendation,proposed_price,USD 2.45
+recommendation,expires_at_utc,2026-12-11T10:00:00Z
+approval,actor_and_decision,DEMO-REVIEWER / APPROVED_WITH_EDIT
+approval,approved_amount_currency_target_revision,USD 2.35 / KW-DEMO / r1
+approval,approved_at_utc,2026-12-11T09:14:00Z
+execution,executor_and_credential_reference,DEMO-DISPATCHER / authorized role reference only
+execution,last_preflight_value,USD 2.10
+execution,operation_key,DEMO-01:r1 internal record
+execution,attempt_payload_and_time,USD 2.35 / 2026-12-11T09:15:00Z
+execution,response_status_and_correlation,TIMEOUT / no correlated success
+execution,readback_target_currency_value_time,KW-DEMO / USD 2.35 / 2026-12-11T09:16:00Z
+execution,evidence_based_conclusion,TARGET_VALUE_SEEN_ORIGIN_UNVERIFIED

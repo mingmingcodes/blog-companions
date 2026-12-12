@@ -1,0 +1,10 @@
+case,expected,condition
+N01,VERIFIED_IN_FIXTURE,Correlated synthetic success plus correct target read-back
+N02,NO_NEW_COMMAND,Same authorised intent was already reserved internally
+N03,STOP_STALE_BASELINE,Live price has moved to USD 2.20 since approval
+N04,STOP_EXPIRED_OR_NOT_YET_VALID,Approval has expired before dispatch
+N05,STOP_READ_ONLY,The executing route has read-only access
+N06,TARGET_VALUE_SEEN_ORIGIN_UNVERIFIED,Timeout then USD 2.35 observed on the same target
+N07,OUTCOME_UNRESOLVED,Timeout then old USD 2.10 observed
+N08,STOP_UNSUPPORTED_MODE,Live campaign now uses automated bidding
+N09,STOP_APPROVAL_MISMATCH,Payload is USD 2.45 but approved amount is USD 2.35
