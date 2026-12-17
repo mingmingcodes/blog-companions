@@ -1,0 +1,13 @@
+{
+  "mode": "synthetic, offline; logical dispatches only",
+  "builds": ["before", "candidate"],
+  "cases": [
+    {"case_id":"T01","scenario":"Initialise without submitting","basic_consent_control":false,"expected_lead_id":null,"expected":{}},
+    {"case_id":"T02","scenario":"Submit an invalid form","basic_consent_control":false,"expected_lead_id":null,"expected":{}},
+    {"case_id":"T03","scenario":"One accepted quote request","basic_consent_control":false,"expected_lead_id":"DEMO-03","expected":{"lead_created":1,"rfq_submit_success":1,"GA4.test/generate_lead":1,"Ads.test/RFQ_web":1}},
+    {"case_id":"T04","scenario":"Double-click or retry the same quote request","basic_consent_control":false,"expected_lead_id":"DEMO-04","expected":{"lead_created":1,"rfq_submit_success":1,"GA4.test/generate_lead":1,"Ads.test/RFQ_web":1}},
+    {"case_id":"T05a","scenario":"Reject measurement; submit an otherwise accepted quote request","basic_consent_control":true,"expected_lead_id":"DEMO-05a","expected":{"lead_created":1,"rfq_submit_success":1}},
+    {"case_id":"T05b","scenario":"Grant before a new, separate quote request","basic_consent_control":true,"expected_lead_id":"DEMO-05b","expected":{"lead_created":1,"rfq_submit_success":1,"GA4.test/generate_lead":1,"Ads.test/RFQ_web":1}},
+    {"case_id":"T06","scenario":"Accepted request with simulated 150 ms redirect","basic_consent_control":false,"expected_lead_id":"DEMO-06","expected":{"lead_created":1,"rfq_submit_success":1,"GA4.test/generate_lead":1,"Ads.test/RFQ_web":1}}
+  ]
+}

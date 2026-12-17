@@ -1,0 +1,15 @@
+﻿build,case_id,result,crm,business_events,ga4_logical_dispatches,ads_web_logical_dispatches,ads_import_route_markers,issues
+before,T01,FAIL,0,0,0,1,0,"Ads.test/RFQ_web: expected 0, observed 1 | DISPATCH_WITHOUT_MATCHING_SUCCESS"
+before,T02,PASS,0,0,0,0,0,
+before,T03,PASS,1,1,1,1,0,
+before,T04,FAIL,1,2,2,2,0,"Ads.test/RFQ_web: expected 1, observed 2 | GA4.test/generate_lead: expected 1, observed 2 | rfq_submit_success: expected 1, observed 2"
+before,T05a,PASS,1,1,0,0,0,
+before,T05b,PASS,1,1,1,1,0,
+before,T06,FAIL,1,1,0,1,0,"GA4.test/generate_lead: expected 1, observed 0"
+candidate,T01,PASS,0,0,0,0,0,
+candidate,T02,PASS,0,0,0,0,0,
+candidate,T03,PASS,1,1,1,1,0,
+candidate,T04,PASS,1,1,1,1,0,
+candidate,T05a,PASS,1,1,0,0,0,
+candidate,T05b,PASS,1,1,1,1,0,
+candidate,T06,PASS,1,1,1,1,0,

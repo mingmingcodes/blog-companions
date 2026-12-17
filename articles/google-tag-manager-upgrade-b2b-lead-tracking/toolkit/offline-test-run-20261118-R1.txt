@@ -1,0 +1,17 @@
+SIMULATION ONLY | before: 4/7 pass; failures: T01, T04, T06
+SIMULATION ONLY | candidate: 7/7 pass; failures: none
+test_baseline_detects_false_positive_duplicate_and_missing_dispatch (test_lead_trace.AcceptanceTests.test_baseline_detects_false_positive_duplicate_and_missing_dispatch) ... ok
+test_basic_mode_refuses_dispatch_after_denied_state (test_lead_trace.AcceptanceTests.test_basic_mode_refuses_dispatch_after_denied_state) ... ok
+test_candidate_fixture_covers_every_phase (test_lead_trace.AcceptanceTests.test_candidate_fixture_covers_every_phase) ... ok
+test_different_products_for_one_confirmed_lead_are_not_duplicates (test_lead_trace.AcceptanceTests.test_different_products_for_one_confirmed_lead_are_not_duplicates) ... ok
+test_grant_must_precede_dispatch_even_if_counts_match (test_lead_trace.AcceptanceTests.test_grant_must_precede_dispatch_even_if_counts_match) ... ok
+test_retry_with_same_accepted_id_is_not_a_second_accepted_record (test_lead_trace.AcceptanceTests.test_retry_with_same_accepted_id_is_not_a_second_accepted_record) ... ok
+test_right_counts_with_a_wrong_lead_id_are_rejected (test_lead_trace.AcceptanceTests.test_right_counts_with_a_wrong_lead_id_are_rejected) ... ok
+test_unexpected_import_route_is_rejected_even_when_direct_route_is_correct (test_lead_trace.AcceptanceTests.test_unexpected_import_route_is_rejected_even_when_direct_route_is_correct) ... ok
+test_unknown_signal_cannot_be_silently_ignored (test_lead_trace.AcceptanceTests.test_unknown_signal_cannot_be_silently_ignored) ... ok
+test_zero_expected_counts_cannot_pass_without_a_trace (test_lead_trace.AcceptanceTests.test_zero_expected_counts_cannot_pass_without_a_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK

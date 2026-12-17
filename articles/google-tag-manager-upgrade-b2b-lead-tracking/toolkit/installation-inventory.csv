@@ -1,0 +1,5 @@
+﻿example_or_real,route_or_template,loader_path,loader_id,independent_target_and_action,inline_config_dependency,initialisation_trigger,release_track,container_version,owner,evidence_reference
+EXAMPLE,/request-quote,/gtm.js,GTM-EXAMPLE,GA4 test stream / generate_lead; Ads test / RFQ_web,none,standard Initialization,existing GTM; evaluate optional optimisation,,web engineer,
+EXAMPLE,/products,/gtag/js,G-EXAMPLE,GA4 test stream,send_page_view checked in legacy config,migrated / config support on / allowed ID,supported legacy Google tag,,analytics owner,
+EXAMPLE,/old-quote,/gtm.js,GTM-EXAMPLE,AW-EXAMPLE via inline config,required for target routing in this example,old assumed config wait,unsupported dependency; assess notice,,web engineer,
+REAL,,,,,,,,,,

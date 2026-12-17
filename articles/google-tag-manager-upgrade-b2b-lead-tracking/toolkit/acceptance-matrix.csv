@@ -1,0 +1,8 @@
+﻿case,scenario,consent_policy,expected_confirmed_new_crm,expected_business_signal,expected_ga4_logical_event,expected_ads_web_action_signal,expected_other_action_signals,actual_ga4,actual_ads_action,actual_crm,verdict,evidence_reference,owner
+T01,Page loads; exercise config event if present,granted,0,0,0,0,0,,,,,,
+T02,Invalid form; include API rejection in live QA,granted,0,0,0,0,0,,,,,,
+T03,One accepted quote request,granted,1,1,1,1,0,,,,,,
+T04,Double click or retry same request,granted,1,1,1,1,0,,,,,,
+T05a,Reject measurement: otherwise accepted form,"basic, denied",1,1,0,0,0,,,,,,
+T05b,"Grant first, then submit a new form","basic, granted",1,1,1,1,0,,,,,,
+T06,Accepted form with short post-success redirect,granted,1,1,1,1,0,,,,,,

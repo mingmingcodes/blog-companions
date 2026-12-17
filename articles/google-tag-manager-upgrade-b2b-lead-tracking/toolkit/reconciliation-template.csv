@@ -1,0 +1,3 @@
+﻿time_zone,cohort_start,cohort_end,count_by,eligible_population,conversion_action,count_setting,primary_secondary_or_goal,attribution_window,consent_scope,processing_completeness,crm_scope,observed_value,difference_reason,evidence_reference
+UTC,,,form submission time,controlled test leads,,,,,test policy,,confirmed new quote requests,,,
+,,,conversion time where comparable,matching paid and eligible cohort,,,,,,,same business definition,,,

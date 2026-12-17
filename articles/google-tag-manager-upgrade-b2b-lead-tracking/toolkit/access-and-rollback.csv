@@ -1,0 +1,6 @@
+﻿scope,owner,before_state,expected_after_state,observed_after_state,recovery_action,evidence_reference,verdict
+Website revision and CMP policy,,,,,Revert website/CMP independently where changed,,
+GTM container version,,,,,Republish a previously verified version; replay essential cases,,
+Direct account/container users,,,,,Check actual named roles and responsible internal admins,,
+External Account Links and destination routing,,,,,Inspect links and effective access separately from routing; verify desired changes,,
+Tag Assistant access by authorised role,,,,,Recheck allowed and disallowed role views,,
